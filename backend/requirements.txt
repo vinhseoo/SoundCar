@@ -1,0 +1,18 @@
+# ============================================================
+# Cài qua pacman (chỉ áp dụng nếu dùng Python từ MSYS2/ucrt64):
+#   pacman -S mingw-w64-ucrt-x86_64-python-numpy
+#   pacman -S mingw-w64-ucrt-x86_64-python-scipy
+#   pacman -S mingw-w64-ucrt-x86_64-python-pandas
+#   pacman -S mingw-w64-ucrt-x86_64-python-scikit-learn
+#   pacman -S mingw-w64-ucrt-x86_64-python-librosa
+#   pacman -S mingw-w64-ucrt-x86_64-python-soundfile
+#   pacman -S mingw-w64-ucrt-x86_64-python-fastapi
+#   pacman -S mingw-w64-ucrt-x86_64-python-pydantic
+#   pacman -S mingw-w64-ucrt-x86_64-uvicorn
+#
+# Cài qua pip (dùng được cho cả MSYS2 lẫn Python từ python.org):
+# ============================================================
+python-multipart
+aiofiles
+mysql-connector-python
+python-dotenv
