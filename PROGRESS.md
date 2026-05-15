@@ -2,8 +2,8 @@
 
 > Project: Xây dựng hệ CSDL lưu trữ và tìm kiếm tiếng động cơ  
 > Môn: Cơ sở dữ liệu đa phương tiện — PTIT  
-> Last updated: 2026-04-23  
-> Status: **HOÀN THÀNH** — Sẵn sàng chạy
+> Last updated: 2026-05-10  
+> Status: **HOÀN THÀNH** — Sẵn sàng chạy (500 file)
 
 ---
 
@@ -12,7 +12,7 @@
 ```
 Backend  : Python 3 + FastAPI + MySQL 8.0 + librosa
 Frontend : React + TypeScript + Vite + Tailwind CSS + Recharts
-Data     : 152 file .wav, tổ chức theo Brand/Model/RPM
+Data     : 500 file .wav, tổ chức theo Brand/Model/RPM (152 gốc + 348 augmented)
 Config   : backend/.env (DB credentials, không commit git)
 ```
 
@@ -70,9 +70,10 @@ Config   : backend/.env (DB credentials, không commit git)
 
 ## Dữ liệu
 
-- **Tổng số file**: 152 file .wav
+- **Tổng số file**: 500 file .wav (152 gốc + 348 augmented)
 - **Hãng xe**: AlphaRomeo, BMW, Chevrolet, Citroen, Daewoo, Fiat, Ford, Hyundai, Opel, Peugeot, Renault, Seat, Skoda, Suzuki, Toyota, VolksWagen (16 hãng)
 - **RPM levels**: 1000, 1500, 2000
+- **Augmentation**: Pitch Shifting (±1, ±2 semitone), Time Stretching, Gaussian Noise
 - **Thư mục**: `data/audio/`
 
 ---
